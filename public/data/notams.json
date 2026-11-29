@@ -19,21 +19,6 @@
       "notamNumber": "A2182/26",
       "icaoMessage": "MSLP A2182/26 International 10/19/2026 0330 01/18/2027 2200 UNMANNED AIRCRAFT WILL TAKE PLACE F)16000FT AMSL G)19000FT AMSL",
       "startDate": "2025-01-01T00:00:00Z"
-    },
-    {
-      "notamNumber": "A2520/26",
-      "icaoMessage": "MSLP A2520/26 International 11/27/2026 0133 11/29/2026 1030 RWY 07/25 CLSD",
-      "startDate": "2025-01-01T00:00:00Z"
-    },
-    {
-      "notamNumber": "A2506/26",
-      "icaoMessage": "MSLP A2506/26 International 11/26/2026 0500 11/29/2026 0900 AFTN SERVICE AT EL SALVADOR INTL AP SUBJ INTRP DUE TO MAINT",
-      "startDate": "2025-01-01T00:00:00Z"
-    },
-    {
-      "notamNumber": "A2507/26",
-      "icaoMessage": "MSLP A2507/26 International 11/26/2026 0500 11/29/2026 0900 GND-GND COM CH USED FOR ATS BTN EL SALVADOR APP, ADJACENT APP AND CENAMER ACC SUBJ INTRP DUE TO MAINT",
-      "startDate": "2025-01-01T00:00:00Z"
     }
   ]
 }
