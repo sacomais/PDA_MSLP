@@ -24,6 +24,11 @@
       "notamNumber": "A2545/26",
       "icaoMessage": "MSLP A2545/26 International 12/24/2026 0000 01/06/2027 2359 TRIGGER NOTAM-PERM EL SALVADOR AIRAC EAIP AMDT 19/26 WEF 24 DEC 2026 AFFECTED PARTS MSLP AD 2, AD 2.24 AREA CHART, AD CHART, TYPE A OBST CHART, PARKING AND DCKG CHART",
       "startDate": "2025-01-01T00:00:00Z"
+    },
+    {
+      "notamNumber": "A2580/26",
+      "icaoMessage": "MSLP A2580/26 International 12/16/2026 0500 12/16/2026 1030 RWY 07/25 CLSD",
+      "startDate": "2025-01-01T00:00:00Z"
     }
   ]
 }
