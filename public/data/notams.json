@@ -26,6 +26,11 @@
       "startDate": "2025-01-01T00:00:00Z"
     },
     {
+      "notamNumber": "A2706/26",
+      "icaoMessage": "MSLP A2706/26 International 12/15/2026 1830 12/16/2026 2359 TWY A BTN TWY E AND TWY H CLSD",
+      "startDate": "2025-01-01T00:00:00Z"
+    },
+    {
       "notamNumber": "A2580/26",
       "icaoMessage": "MSLP A2580/26 International 12/16/2026 0500 12/16/2026 1030 RWY 07/25 CLSD",
       "startDate": "2025-01-01T00:00:00Z"
